@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LoL Esports Simulator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="sticky-header">
+        <h1>13-0</h1>
+        
+        <div id="draft-board">
+            <div class="slot" data-role="top">
+                <div class="slot-title">TOP</div>
+                <div class="pick">Empty</div>
+            </div>
+            <div class="slot" data-role="jng">
+                <div class="slot-title">JNG</div>
+                <div class="pick">Empty</div>
+            </div>
+            <div class="slot" data-role="mid">
+                <div class="slot-title">MID</div>
+                <div class="pick">Empty</div>
+            </div>
+            <div class="slot" data-role="bot">
+                <div class="slot-title">BOT</div>
+                <div class="pick">Empty</div>
+            </div>
+            <div class="slot" data-role="sup">
+                <div class="slot-title">SUP</div>
+                <div class="pick">Empty</div>
+            </div>
+        </div>
+
+        <div id="controls">
+            <button id="roll-btn">Roll League & Year</button>
+            <button id="sim-btn" class="hidden">Simulate Worlds!</button>
+        </div>
+
+        <div id="roll-result"></div>
+
+        <div id="filter-container" class="hidden">
+            <input type="text" id="player-search" placeholder="Search Player or Team...">
+            <div id="role-filters">
+                <button class="filter-btn active" data-filter="all">ALL</button>
+                <button class="filter-btn" data-filter="top">TOP</button>
+                <button class="filter-btn" data-filter="jng">JNG</button>
+                <button class="filter-btn" data-filter="mid">MID</button>
+                <button class="filter-btn" data-filter="bot">BOT</button>
+                <button class="filter-btn" data-filter="sup">SUP</button>
+            </div>
+        </div>
+    </div>
+
+    <div id="player-pool"></div>
+
+    <div id="tournament-section" class="hidden">
+        <h2 style="text-align: center; color: #c5a059;">Championship Simulation</h2>
+        <div id="tournament-log"></div>
+        <button id="play-again-btn" class="hidden" style="margin: 20px auto; display: block;">Play Again</button>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
